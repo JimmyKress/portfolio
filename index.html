@@ -4,414 +4,560 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO básico -->
+    <meta name="description" content="Germán Krebs — Programador Full Stack especializado en APIs REST, SaaS, integración de pagos y seguridad web (OWASP). React, Node.js, Angular, MySQL.">
+    <meta name="keywords" content="Full Stack Developer, React, Node.js, Angular, APIs REST, SaaS, MySQL, Ethical Hacking, OWASP, Tucumán Argentina">
+    <meta name="author" content="Germán Krebs">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph (LinkedIn, WhatsApp, etc.) -->
+    <meta property="og:type"        content="website">
+    <meta property="og:title"       content="Germán Krebs — Full Stack Developer">
+    <meta property="og:description" content="Programador Full Stack especializado en APIs REST, SaaS, integración de pagos y seguridad web.">
+    <meta property="og:image"       content="img/perfil.jpg">
+    <meta property="og:locale"      content="es_AR">
+
+
+    <title>Germán Krebs — Portfolio</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.2/css/all.min.css" integrity="sha512-1sCRPdkRXhBV2PBLUdRb4tMg1w2YPf37qatUFeS7zlBy7jJI8Lf4VHwWfZZfpXtYSLy85pkm9GaYVYMfw5BC1A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
-    <script type="text/javascript" src="https://cdn.emailjs.com/dist/email.min.js"></script>
-    <title>Portfolio</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
     <link rel="stylesheet" href="estilo.css">
 </head>
 <body>
-    <!-- MENU ENCABEZADO -->
-    <div class="contenedor-header">
-        <header>
-            <div class="logo">
-                <a href="#">Germán</a>
-            </div>
+
+    <!-- FONDO -->
+
+    <!-- NAV -->
+    <header id="navbar">
+        <div class="nav-inner">
+            <a href="#inicio" class="nav-logo">gk<span>.</span></a>
             <nav id="nav">
-                <ul>
-                    <li><a href="#inicio" onclick="seleccionar()">INICIO</a></li>
-                    <li><a href="#sobremi" onclick="seleccionar()">SOBRE MI</a></li>
-                    <li><a href="#skills" onclick="seleccionar()">HABILIDADES</a></li>
-                    <li><a href="#curriculum" onclick="seleccionar()">CURRICULUM</a></li>
-                    <li><a href="#contacto" onclick="seleccionar()">CONTACTO</a></li>
-                </ul>
+                <a href="#inicio"    onclick="cerrarMenu()">Inicio</a>
+                <a href="#sobremi"   onclick="cerrarMenu()">Sobre mí</a>
+                <a href="#skills"    onclick="cerrarMenu()">Skills</a>
+                <a href="#proyectos" onclick="cerrarMenu()">Proyectos</a>
+                <a href="#formacion" onclick="cerrarMenu()">Formación</a>
+                <a href="#contacto"  onclick="cerrarMenu()">Contacto</a>
             </nav>
-            <div class="nav-responsive" onclick="mostrarOcultarMenu()">
+            <button class="nav-toggle" id="navToggle" aria-label="Menú">
                 <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- 00 MAIN -->
+    <section id="inicio" class="hero">
+        <div class="hero-inner">
+            <div class="hero-foto">
+                <img src="img/perfil.jpg" alt="Foto de perfil de Germán Krebs">
             </div>
-        </header>
-      </div>
-      
-    <!-- SECCION INICIO -->
-    <section id="inicio" class="inicio">
-        <div class="contenido-banner">
-            <div class="contenedor-img">
-                <img src="img/perfil.jpg" alt="">
-            </div>
-            <h1>GERMAN KREBS</h1>
-            <h2>Técnico Superior en Programación</h2>
-            <div class="redes">
-                <a href="https://www.linkedin.com/in/germankrebs/" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a>
+            <div class="hero-texto">
+                <p class="hero-saludo">// Full Stack Developer</p>
+                <h1 class="hero-nombre">Germán <span>Krebs</span></h1>
+                <h2 class="hero-rol">APIs REST <span class="sep">·</span> SaaS <span class="sep">·</span> Web Apps</h2>
+                <p class="hero-desc">
+                    Programador especializado en el desarrollo de aplicaciones web completas, desde la interfaz hasta la infraestructura. Experiencia en APIs
+                    REST, arquitecturas SaaS, integración de pagos y despliegue en producción, con foco en código limpio, rendimiento y seguridad desde el
+                    diseño.
+                </p>
+                <div class="hero-btns">
+                    <a href="#contacto" class="btn-primary">Contactame</a>
+                    <a href="CV/CV_[German_Krebs].pdf" download class="btn-outline">
+                        Descargar CV <i class="fa-solid fa-download"></i>
+                    </a>
+                </div>
+                <div class="hero-redes">
+                    <a href="https://www.linkedin.com/in/germankrebs/" target="_blank" aria-label="LinkedIn">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+                    <a href="https://github.com/JimmyKress" target="_blank" aria-label="GitHub">
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+                </div>
             </div>
         </div>
     </section>
 
-    <!-- SECCION SOBRE MI -->
-    <section id="sobremi" class="sobremi">
-        <div class="contenido-seccion">
-            <h2>Sobre Mí</h2>
-            <p><span>Hola, me llamo German Krebs.</span> 
-                
-            Soy Técnico Superior en Programación con experiencia en desarrollo web integral,
-            abarcando tanto el back-end como el front-end. Mi enfoque es crear aplicaciones completas y
-            bien estructuradas, donde la funcionalidad y el diseño trabajan en conjunto para brindar la
-            mejor experiencia al usuario. En mi portafolio podrás ver proyectos que representan mi
-            dedicación y equilibrio entre ambas áreas del desarrollo.
-            </p>
-
-            <div class="fila">
-                <!-- datos personales -->
-                <div class="col">
-                    <h3>Datos Personales</h3>
-                    <ul>
-                        <li>
-                            <strong>Fecha de nacimiento</strong><br>
-                            12-01-1997
-                        </li>
-                        <li>
-                            <strong>Teléfono</strong><br>
-                            +54 (0381)5293658
-                        </li>
-                        <li>
-                            <strong>Email</strong><br>
-                            g.krebs12@gmail.com
-                        </li>
-                        <li>
-                            <strong>Ubicación</strong><br>
-                            Tucuman, Argentina
-                        </li>
-                        <li>
-                            <strong>Cargo</strong><br>
-                            <span>Independiente</span>
-                        </li>
+    <!-- 01 SOBRE MÍ -->
+    <section id="sobremi" class="seccion">
+        <div class="sec-inner">
+            <div class="sec-num">01</div>
+            <span class="sec-num-label">01</span>
+            <h2 class="sec-titulo">Sobre mí</h2>
+            <div class="sobremi-grid">
+                <div class="sobremi-bio">
+                    <p>
+                        Programador Full Stack con experiencia en el desarrollo de aplicaciones web completas,
+                        APIs REST y arquitecturas SaaS. Trabajo en todo el stack: interfaces modernas con
+                        <strong class="hl">React y Angular</strong>, backends robustos con <strong class="hl">Node.js + Express</strong>,
+                        bases de datos relacionales con <strong class="hl">MySQL</strong> y despliegue en producción
+                        sobre <strong class="hl">VPS con Nginx y SSL</strong>. Además, cuento con formación universitaria
+                        en <strong class="hl">Hacking Ético (UTN.BA)</strong>, lo que me permite construir sistemas
+                        seguros desde el diseño, aplicando OWASP Top 10, autenticación JWT y secure coding en cada proyecto.
+                    </p>
+                    <ul class="datos">
+                        <li><span class="dato-label">Ubicación</span><span>Tucumán, Argentina</span></li>
+                        <li><span class="dato-label">Email</span><span>g.krebs12@gmail.com</span></li>
+                        <li><span class="dato-label">Teléfono</span><span>+54 (0381) 5293658</span></li>
+                        <li><span class="dato-label">Idiomas</span><span>Español (nativo) · Inglés técnico (en proceso)</span></li>
+                        <li><span class="dato-label">Disponibilidad</span><span class="disponible">Disponible para nuevas oportunidades laborales</span></li>
                     </ul>
                 </div>
-
-                <!-- intereses -->
-                <div class="col">
-                    <h3 class="intereses">Intereses</h3>
-                    <div class="contenedor-intereses">
-                        <div class="interes">
-                            <i class="fa-solid fa-gamepad"></i>
-                            <span>JUEGOS</span>
-                        </div>
-                        <div class="interes">
-                            <i class="fa-solid fa-computer"></i>
-                            <span class="web">PROGRAMACIÓN WEB</span>
-                        </div>
-                        <div class="interes">
-                            <i class="fa-solid fa-tv"></i>
-                            <span>SERIES</span>
-                        </div>
-                        <div class="interes">
-                            <i class="fa-solid fa-person-hiking"></i>
-                            <span>DEPORTE</span>
-                        </div>
+                <div class="sobremi-cards">
+                    <div class="info-card">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        <strong>Seguridad</strong>
+                        <span>OWASP · Ethical Hacking · Secure Coding</span>
+                    </div>
+                    <div class="info-card">
+                        <i class="fa-solid fa-code"></i>
+                        <strong>Full Stack</strong>
+                        <span>React · Node.js · Angular · MySQL</span>
+                    </div>
+                    <div class="info-card">
+                        <i class="fa-solid fa-server"></i>
+                        <strong>DevOps</strong>
+                        <span>VPS · Nginx · SSL · Git</span>
+                    </div>
+                    <div class="info-card">
+                        <i class="fa-solid fa-bug"></i>
+                        <strong>Hacking Ético</strong>
+                        <span>Burp Suite · Nmap · SQLMap</span>
                     </div>
                 </div>
             </div>
-            <a href="CV\CV_[German_Krebs].pdf" download style="text-decoration: none;">
-                <button>
-                    Descargar CV <i class="fa-solid fa-download"></i>
-                    <span class="overlay"></span>
-                </button>
-            </a>
         </div>
     </section>
 
-    <!-- SECCION SKILLS -->
-    <section class="skills" id="skills">
-        <div class="contenido-seccion">
-            <h2>Habilidades</h2>
-            <div class="fila">
-                <!-- Technical Skill -->
-                <div class="col">
-                    <h3>Technical Skills</h3>
-                    <div class="skill">
-                        <span>Javascript</span>
-                        <div class="barra-skill">
-                            <div class="progreso">
-                                <span>75%</span>
-                            </div>
-                        </div>
+    <!-- 02 SKILLS -->
+    <section id="skills" class="seccion seccion-alt">
+        <div class="sec-inner">
+            <div class="sec-num">02</div>
+            <span class="sec-num-label">02</span>
+            <h2 class="sec-titulo">Stack &amp; Skills</h2>
+
+            <!-- SEGURIDAD -->
+            <div class="skills-grupo">
+                <h3 class="skills-cat"><i class="fa-solid fa-shield-halved"></i> Seguridad</h3>
+                <div class="tags tags-icon">
+                    <div class="tag-icon tag-icon-sec">
+                        <i class="fa-solid fa-shield-halved tag-fa"></i>
+                        <span>OWASP Top 10</span>
                     </div>
-                    <div class="skill">
-                        <span>HTML & CSS</span>
-                        <div class="barra-skill">
-                            <div class="progreso">
-                                <span>90%</span>
-                            </div>
-                        </div>
+                    <div class="tag-icon tag-icon-sec">
+                        <i class="fa-solid fa-bug tag-fa"></i>
+                        <span>Ethical Hacking</span>
                     </div>
-                    <div class="skill">
+                    <div class="tag-icon tag-icon-sec">
+                        <i class="fa-solid fa-code tag-fa"></i>
+                        <span>Secure Coding</span>
+                    </div>
+                    <div class="tag-icon tag-icon-sec">
+                        <i class="fa-solid fa-key tag-fa"></i>
+                        <span>JWT</span>
+                    </div>
+                    <div class="tag-icon tag-icon-sec">
+                        <i class="fa-solid fa-gauge tag-fa"></i>
+                        <span>Rate Limiting</span>
+                    </div>
+                    <div class="tag-icon tag-icon-sec">
+                        <i class="fa-solid fa-lock tag-fa"></i>
+                        <span>Hardening</span>
+                    </div>
+                    <div class="tag-icon tag-icon-sec">
+                        <i class="fa-solid fa-magnifying-glass tag-fa"></i>
+                        <span>Burp Suite</span>
+                    </div>
+                    <div class="tag-icon tag-icon-sec">
+                        <i class="fa-solid fa-network-wired tag-fa"></i>
+                        <span>Nmap</span>
+                    </div>
+                    <div class="tag-icon tag-icon-sec">
+                        <i class="fa-solid fa-database tag-fa"></i>
+                        <span>SQLMap</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- FRONTEND -->
+            <div class="skills-grupo">
+                <h3 class="skills-cat"><i class="fa-solid fa-display"></i> Frontend</h3>
+                <div class="tags tags-icon">
+                    <div class="tag-icon">
+                        <i class="devicon-react-original colored tag-di"></i>
+                        <span>React</span>
+                    </div>
+                    <div class="tag-icon">
+                        <i class="devicon-vitejs-plain colored tag-di"></i>
+                        <span>Vite</span>
+                    </div>
+                    <div class="tag-icon">
+                        <i class="devicon-tailwindcss-original colored tag-di"></i>
+                        <span>TailwindCSS</span>
+                    </div>
+                    <div class="tag-icon">
+                        <i class="devicon-angular-plain colored tag-di"></i>
                         <span>Angular</span>
-                        <div class="barra-skill">
-                            <div class="progreso">
-                                <span>60%</span>
-                            </div>
-                        </div>
                     </div>
-                    <div class="skill">
+                    <div class="tag-icon">
+                        <img src="https://primefaces.org/cdn/primeng/images/primeng-logo-dark.svg" alt="PrimeNG" style="width:40px;height:40px;object-fit:contain;">
+                        <span>PrimeNG</span>
+                    </div>
+                    <div class="tag-icon">
+                        <i class="devicon-html5-plain colored tag-di"></i>
+                        <span>HTML5</span>
+                    </div>
+                    <div class="tag-icon">
+                        <i class="devicon-css3-plain colored tag-di"></i>
+                        <span>CSS3</span>
+                    </div>
+                    <div class="tag-icon">
+                        <i class="devicon-bootstrap-plain colored tag-di"></i>
+                        <span>Bootstrap</span>
+                    </div>
+                    <div class="tag-icon">
+                        <i class="devicon-javascript-plain colored tag-di"></i>
+                        <span>JavaScript</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- BACKEND -->
+            <div class="skills-grupo">
+                <h3 class="skills-cat"><i class="fa-solid fa-server"></i> Backend</h3>
+                <div class="tags tags-icon">
+                    <div class="tag-icon">
+                        <i class="devicon-nodejs-plain colored tag-di"></i>
+                        <span>Node.js</span>
+                    </div>
+                    <div class="tag-icon">
+                        <i class="devicon-express-original tag-di"></i>
+                        <span>Express</span>
+                    </div>
+                    <div class="tag-icon">
+                        <i class="fa-solid fa-plug tag-fa"></i>
+                        <span>APIs REST</span>
+                    </div>
+                    <div class="tag-icon">
+                        <i class="devicon-php-plain colored tag-di"></i>
                         <span>PHP</span>
-                        <div class="barra-skill">
-                            <div class="progreso">
-                                <span>70%</span>
-                            </div>
-                        </div>
                     </div>
-                    <div class="skill">
+                    <div class="tag-icon">
+                        <i class="devicon-mysql-plain colored tag-di"></i>
                         <span>MySQL</span>
-                        <div class="barra-skill">
-                            <div class="progreso">
-                                <span>60%</span>
-                            </div>
-                        </div>
+                    </div>
+                    <div class="tag-icon">
+                        <i class="fa-solid fa-key tag-fa"></i>
+                        <span>JWT</span>
                     </div>
                 </div>
-                <!-- Professional Skills -->
-                <div class="col">
-                    <h3>Professional Skills</h3>
-                    <div class="skill">
-                        <span>Comunicación</span>
-                        <div class="barra-skill">
-                            <div class="progreso">
-                                <span>80%</span>
-                            </div>
-                        </div>
+            </div>
+
+            <!-- DEVOPS -->
+            <div class="skills-grupo">
+                <h3 class="skills-cat"><i class="fa-solid fa-gears"></i> DevOps &amp; Herramientas</h3>
+                <div class="tags tags-icon">
+                    <div class="tag-icon">
+                        <i class="devicon-nginx-original colored tag-di"></i>
+                        <span>Nginx</span>
                     </div>
-                    <div class="skill">
-                        <span>Trabajo en Equipo</span>
-                        <div class="barra-skill">
-                            <div class="progreso">
-                                <span>99%</span>
-                            </div>
-                        </div>
+                    <div class="tag-icon">
+                        <i class="devicon-git-plain colored tag-di"></i>
+                        <span>Git</span>
                     </div>
-                    <div class="skill">
-                        <span>Creatividad</span>
-                        <div class="barra-skill">
-                            <div class="progreso">
-                                <span>99%</span>
-                            </div>
-                        </div>
+                    <div class="tag-icon">
+                        <i class="devicon-github-original tag-di"></i>
+                        <span>GitHub</span>
                     </div>
-                    <div class="skill">
-                        <span>Dedicación</span>
-                        <div class="barra-skill">
-                            <div class="progreso">
-                                <span>99%</span>
-                            </div>
-                        </div>
+                    <div class="tag-icon">
+                        <i class="fa-solid fa-server tag-fa"></i>
+                        <span>VPS</span>
+                    </div>
+                    <div class="tag-icon">
+                        <i class="fa-solid fa-lock tag-fa"></i>
+                        <span>HTTPS / SSL</span>
+                    </div>
+                    <div class="tag-icon">
+                        <i class="fa-solid fa-fire-flame-curved tag-fa"></i>
+                        <span>Firewall</span>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- SECCION CURRICULUM -->
-    <section id="curriculum" class="curriculum">
-        <div class="contenido-seccion">
-            <h2>Curriculum</h2>
-            <div class="fila">
-                <div class="col izquierda">
-                    <h3>Educación</h3>
-                    <div class="item izq">
-                        <h4>Técnico Superior en Programación</h4>
-                        <span class="casa">Teclab Instituto Técnico Superior</span>
-                        <span class="fecha">2020 - 2022</span>
-                        <p>
-                            Me gradué en la Universidad con un título en Técnico Superior en Programación. 
-                            Durante mi tiempo en la universidad, adquirí habilidades prácticas y experiencia en programación Back-End, 
-                            así como experiencia en desarrollo web utilizando tecnologías como Angular, HTML, CSS, JavaScript y TypeScript.
-                        </p>
-                        <div class="conectori">
-                            <div class="circuloi"></div>
+    <!-- 03 PROYECTOS -->
+    <section id="proyectos" class="seccion">
+        <div class="sec-inner">
+            <div class="sec-num">03</div>
+            <span class="sec-num-label">03</span>
+            <h2 class="sec-titulo">Proyectos</h2>
+
+            <div class="proyectos-grid">
+
+                <!-- Flux Wallet -->
+                <article class="proyecto-card">
+                    <div class="proy-head">
+                        <span class="proy-num">01</span>
+                        <div class="proy-links">
+                            <a href="https://github.com/JimmyKress/Flux---Billetera" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                            <a href="http://fluxmediosdigitales.com/" target="_blank" aria-label="Web"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
                         </div>
                     </div>
-                    <div class="item izq">
-                        <h4>Desarrollo de Videojuegos</h4>
-                        <span class="casa">UTN Facultad Regional Buenos Aires</span>
-                        <span class="fecha">2024</span>
-                        <p>
-                            Estoy cursando un programa en el desarrollo de videojuegos,
-                            donde aprendo a usar herramientas como Unity para la creación de juegos,
-                            Blender para diseño y modelado 3D, y C# como lenguaje de programación.
-                            Este curso me está permitiendo desarrollar habilidades técnicas para crear
-                            experiencias interactivas y gráficas.
-                        </p>
-                        <div class="conectori">
-                            <div class="circuloi"></div>
+                    <h3>Flux Wallet | 2025 - 2026</h3>
+                    <p class="proy-tipo">Full Stack &amp; Auditoría de Seguridad</p>
+                    <p class="proy-desc">
+                        Billetera digital con React + Vite + TailwindCSS. Backend Node.js + Express con
+                        autenticación JWT + refresh token, sanitización de inputs y middlewares de seguridad.
+                        Integración Mercado Pago. Auditoría OWASP Top 10: control de acceso, inyecciones
+                        SQL/XSS, headers y rate limiting.
+                    </p>
+                    <div class="proy-stack">
+                        <span>React</span><span>Node.js</span><span>MySQL</span>
+                        <span>JWT</span><span>OWASP</span><span>Mercado Pago</span>
+                        <span>Nginx</span><span>SSL</span><span>VPS</span>
+                    </div>
+                </article>
+
+                <!-- ARW Pay -->
+                <article class="proyecto-card">
+                    <div class="proy-head">
+                        <span class="proy-num">02</span>
+                        <div class="proy-links">
+                            <a href="https://github.com/JimmyKress/Arwpay-Billetera" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                            <a href="https://arwpay.com/" target="_blank" aria-label="Web"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
                         </div>
                     </div>
-                    
+                    <h3>ARW Pay 2025 - 2026</h3>
+                    <p class="proy-tipo">Full Stack &amp; Auditoría de Seguridad</p>
+                    <p class="proy-desc">
+                        Plataforma de pagos con React + Vite + TailwindCSS. Backend Node.js + Express
+                        (JWT, validación de payloads, CORS, logging de auditoría). Integración SOAP con ePagos.
+                        Auditoría: autenticación, validación de inputs, CORS y headers de seguridad.
+                    </p>
+                    <div class="proy-stack">
+                        <span>React</span><span>Node.js</span><span>SOAP</span>
+                        <span>JWT</span><span>OWASP</span><span>ePagos</span>
+                        <span>Nginx</span><span>SSL</span><span>VPS</span>
+                    </div>
+                </article>
+
+                <!-- NORDATA -->
+                <article class="proyecto-card">
+                    <div class="proy-head">
+                        <span class="proy-num">03</span>
+                        <div class="proy-links">
+                            <a href="https://github.com/JimmyKress/rkalmacendebebidas.git" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                            <a href="https://rkalmacendebebidas.com/" target="_blank" aria-label="Web"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </div>
+                    <h3>RKvinos (en proceso) - 2026</h3>
+                    <p class="proy-tipo">Full Stack</p>
+                    <p class="proy-desc">
+                        RK Vinos — Plataforma de E-commerce de Vinos (Proyecto Personal)
+                        Esta en desarrollo una plataforma web full-stack para una vinoteca online utilizando React, React Router, 
+                        Context API, Axios, Node.js, Express.js, MySQL y API REST. Implementando autenticación, recuperación de contraseña, 
+                        roles de usuario, carrito de compras, catálogo con filtros, reseñas y comentarios, además de un panel de administración para gestionar productos, 
+                        usuarios y configuración del sitio.
+                    </p>
+                    <div class="proy-stack">
+                        <span>Angular</span><span>Node.js</span><span>Nginx</span>
+                        <span>SSL</span><span>VPS</span>
+                    </div>
+                </article>
+
+                <!-- RUF Desarrollos -->
+                <article class="proyecto-card">
+                    <div class="proy-head">
+                        <span class="proy-num">04</span>
+                        <div class="proy-links"></div>
+                    </div>
+                    <h3>RUF Desarrollos | 2022</h3>
+                    <p class="proy-tipo">Front / Back Developer</p>
+                    <p class="proy-desc">
+                        Desarrollo con HTML/CSS, MySQL, Angular y PHP. Mejora de interfaces de usuario
+                        y reutilización de componentes. (2022 – 2023)
+                    </p>
+                    <div class="proy-stack">
+                        <span>Angular</span><span>PHP</span><span>MySQL</span>
+                        <span>HTML</span><span>CSS</span>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 04 FORMACIÓN -->
+    <section id="formacion" class="seccion seccion-alt">
+        <div class="sec-inner">
+            <div class="sec-num">04</div>
+            <span class="sec-num-label">04</span>
+            <h2 class="sec-titulo">Formación</h2>
+
+            <div class="form-cols">
+                <!-- Estudios -->
+                <div class="form-col">
+                    <h3 class="form-subtit">Estudios</h3>
+                    <div class="timeline">
+
+                        <div class="tl-item">
+                            <div class="tl-fecha">Marzo 2026</div>
+                            <div class="tl-body">
+                                <h4>Experto Universitario en Hacking Ético</h4>
+                                <span class="tl-inst">UTN.BA — 180 horas</span>
+                                <p>Análisis de vulnerabilidades OWASP Top 10, ethical hacking,
+                                secure coding, hardening y pruebas de intrusión en apps web.</p>
+                            </div>
+                        </div>
+
+                        <div class="tl-item">
+                            <div class="tl-fecha">2020 – 2022</div>
+                            <div class="tl-body">
+                                <h4>Programador</h4>
+                                <span class="tl-inst">Teclab Instituto Técnico Superior</span>
+                                <p>Desarrollo web, React, Angular, HTML, CSS, JavaScript, TypeScript y programación Back-End.</p>
+                            </div>
+                        </div>
+
+                    </div>
                 </div>
 
-                <div class="col derecha">
-                    <h3>Experiencia de trabajo</h3>
-                    <div class="item der">
-                        <h4>Desarrollador Full Stack</h4>
-                        <span class="casa">Proyectos Autogestionados</span>
-                        <span class="fecha">2024</span>
-                        <p>
-                            En este proyecto, creé de manera independiente una aplicación web completa utilizando Angular para el front-end y
-                             Node.js con Express para el back-end. La aplicación está diseñada para gestionar una base de datos de vinos, 
-                             permitiendo a los usuarios explorar una lista de bebidas y ver detalles individuales de cada una
-                        </p>
-                        <p>
-                            Además, implementé buenas prácticas de seguridad, incluyendo la gestión de certificados SSL,
-                             protección de las rutas del API, y configuraciones de firewall.
-                              Logré integrar con éxito la aplicación en un servidor VPS,
-                               configurando Nginx para la entrega de archivos estáticos y la gestión del tráfico HTTP/HTTPS.
-                        </p><br>
-                        <strong>URL: </strong><a href="http://rkalmacendebebidas.com/" target="_blank" class="url">rkalmacendebebidas.com/</a><br>
-                        <p class="github"><strong>Repositorio GIT: </strong>
-                            <a href="https://github.com/JimmyKress/rkalmacendebebidas.git" target="_blank" class="url">
-                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-github" viewBox="0 0 16 16">
-                                    <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"/>
-                                </svg>
-                            </a>
-                        </p>
-                        <div class="conectord">
-                            <div class="circulod"></div>
-                        </div>
-                    </div>
-                    <div class="item der">
-                        <h4>Events Platform - Angular Project </h4>
-                        <span class="casa">Proyectos Autogestionados</span>
-                        <span class="fecha">2023</span>
-                        <p>
-                            Este proyecto es una plataforma dinámica desarrollada con Angular,
-                            diseñada para gestionar y visualizar eventos de manera eficiente.
-                            Implementé funcionalidades clave como la gestión de datos en tiempo real y
-                            una interfaz de usuario responsiva que garantiza una experiencia fluida en
-                            diferentes dispositivos. El uso de componentes modulares y servicios optimizados
-                            asegura que la aplicación sea escalable y fácil de mantener.
-                            Es un ejemplo sólido de mi habilidad para desarrollar aplicaciones web modernas
-                            y funcionales utilizando Angular
-                        </p><br>
-                        <strong>URL: </strong><a href="https://events-4aa55.web.app/" target="_blank" class="url">https://events-4aa55.web.app/</a>
-                        <p class="github"><strong>Repositorio GIT: </strong>
-                            <a href="https://github.com/JimmyKress/proyectoEventos.git" target="_blank" class="url">
-                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-github" viewBox="0 0 16 16">
-                                    <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"/>
-                                </svg>
-                            </a>
-                        </p>
-                        
-                        <div class="conectord">
-                            <div class="circulod"></div>
-                        </div>
-                    </div>
-                    <div class="item der">
-                        <h4>Front-end Developer </h4>
-                        <span class="casa">Maspedidos</span>
-                        <span class="fecha">2023</span>
-                        <p>
-                            Participé en proyectos donde implementé soluciones con Angular para el front-end y
-                            PHP en el back-end. Contribuí a la creación de interfaces interactivas y
-                            optimicé la experiencia del usuario mediante componentes reutilizables y mejoras en la estructura del código.
-                        </p>
-                        <div class="conectord">
-                            <div class="circulod"></div>
-                        </div>
-                    </div>
-                    <div class="item der">
-                        <h4>Front-end/Back-end Developer</h4>
-                        <span class="casa">RUF Desarrollos | Robótica de Utilidades Funcionales</span>
-                        <span class="fecha">2022 - 2023</span>
-                        <p>
-                            Como pasante, participé en el desarrollo de una API utilizando tecnologías front-end como HTML,
-                            CSS y Angular, y herramientas back-end como MySQL y PHP. Contribuí al diseño y
-                            desarrollo de interfaces de usuario y al manejo de bases de datos para integrar funcionalidades
-                            clave en la plataforma.
-                        </p>
-                        <div class="conectord">
-                            <div class="circulod"></div>
-                        </div>
+                <!-- Certificados -->
+                <div class="form-col">
+                    <h3 class="form-subtit">Títulos &amp; Certificados</h3>
+                    <div class="cert-lista">
+
+                        <a href="https://drive.google.com/file/d/1EPAlZaY1H7FKstKUXbHHgHZS4NCGWoKd/view?usp=drive_link" download class="cert-card">
+                            <div class="cert-icon">
+                                <i class="fa-solid fa-shield-halved"></i>
+                            </div>
+                            <div class="cert-info">
+                                <strong>Experto Universitario en Hacking Ético</strong>
+                                <span>UTN.BA — 180 horas · 2026</span>
+                            </div>
+                            <i class="fa-solid fa-download cert-link-icon"></i>
+                        </a>
+
+                        <a href="https://drive.google.com/file/d/1uibGeMqTZ9AMgVurQ81GdJL9r22ErhQp/view?usp=drive_link" download class="cert-card">
+                            <div class="cert-icon">
+                                <i class="fa-solid fa-code"></i>
+                            </div>
+                            <div class="cert-info">
+                                <strong>Programador</strong>
+                                <span>Teclab Instituto Técnico Superior · 2022</span>
+                            </div>
+                            <i class="fa-solid fa-download cert-link-icon"></i>
+                        </a>
+
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- SECCION CONTACTO -->
-    <section id="contacto" class="contacto">
-        <div class="contenido-seccion">
-            <h2>CONTACTO</h2>
-            <div class="fila">
+    <!-- 05 CONTACTO -->
+    <section id="contacto" class="seccion">
+        <div class="sec-inner">
+            <div class="sec-num">05</div>
+            <span class="sec-num-label">05</span>
+            <h2 class="sec-titulo">Contacto</h2>
+            <p class="contacto-sub">Disponible para nuevas oportunidades laborales. Si tu empresa busca un desarrollador Full Stack, podés escribirme por aquí.</p>
+
+            <div class="contacto-grid">
                 <!-- Formulario -->
-                <div class="col">
-                    <form id="form">
-                        <div class="field">
-                            <label for="user_name">Nombre</label>
-                            <input type="text" name="user_name" id="user_name" placeholder="Tu Nombre">
+                <form id="form" class="contacto-form">
+                    <div class="field">
+                        <label for="user_name">Nombre</label>
+                        <input type="text" name="user_name" id="user_name" placeholder="Tu nombre">
+                    </div>
+                    <div class="field">
+                        <label for="user_phone">Teléfono</label>
+                        <input type="text" name="user_phone" id="user_phone" placeholder="Número telefónico">
+                    </div>
+                    <div class="field">
+                        <label for="user_email">Email</label>
+                        <input type="email" name="user_email" id="user_email" placeholder="tu@email.com">
+                    </div>
+                    <div class="field">
+                        <label for="user_subject">Tema</label>
+                        <input type="text" name="user_subject" id="user_subject" placeholder="Asunto">
+                    </div>
+                    <div class="field">
+                        <label for="user_message">Mensaje</label>
+                        <textarea name="user_message" id="user_message" rows="6" placeholder="Tu mensaje..."></textarea>
+                    </div>
+                    <button type="submit" id="button">
+                        Enviar mensaje <i class="fa-solid fa-paper-plane"></i>
+                    </button>
+                </form>
+
+                <!-- Info -->
+                <div class="contacto-info">
+                    <div class="cinfo-item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <div>
+                            <strong>Ubicación</strong>
+                            <span>Tucumán, Argentina</span>
                         </div>
-                        <div class="field">
-                            <label for="user_phone">Número Telefónico</label>
-                            <input type="text" name="user_phone" id="user_phone" placeholder="Número telefónico">
+                    </div>
+                    <div class="cinfo-item">
+                        <i class="fa-solid fa-mobile-screen"></i>
+                        <div>
+                            <strong>Teléfono</strong>
+                            <span>+54 (0381) 5293658</span>
                         </div>
-                        <div class="field">
-                            <label for="user_email">Correo Electrónico</label>
-                            <input type="text" name="user_email" id="user_email" placeholder="Dirección de correo">
+                    </div>
+                    <div class="cinfo-item">
+                        <i class="fa-solid fa-envelope"></i>
+                        <div>
+                            <strong>Email</strong>
+                            <span>g.krebs12@gmail.com</span>
                         </div>
-                        <div class="field">
-                            <label for="user_subject">Tema</label>
-                            <input type="text" name="user_subject" id="user_subject" placeholder="Tema">
+                    </div>
+                    <div class="cinfo-item">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                        <div>
+                            <strong>LinkedIn</strong>
+                            <a href="https://www.linkedin.com/in/germankrebs/" target="_blank">germankrebs</a>
                         </div>
-                        <div class="field">
-                            <label for="user_message">Mensaje</label>
-                            <textarea name="user_message" id="user_message" cols="30" rows="10" placeholder="Mensaje"></textarea>
+                    </div>
+                    <div class="cinfo-item">
+                        <i class="fa-brands fa-github"></i>
+                        <div>
+                            <strong>GitHub</strong>
+                            <a href="https://github.com/JimmyKress" target="_blank">JimmyKress</a>
                         </div>
-                        <button type="submit" id="button">
-                            Enviar Mensaje <i class="fa-solid fa-paper-plane"></i>
-                            <span class="overlay"></span>
-                        </button>
-                    </form>
-                </div>
-                <!-- Mapa -->
-                <div class="col">
-                    <img src="img/ubicacion.png" alt="">
-                    <div class="info">
-                        <ul>
-                            <li>
-                                <i class="fa-solid fa-location-dot"></i>
-                                Tucuman, Argentina 
-                            </li>
-                            <li>
-                                <i class="fa-solid fa-mobile-screen"></i>
-                                Telefono: +54 (0381) 5293658
-                            </li>
-                            <li>
-                                <i class="fa-solid fa-envelope"></i>
-                                Email: g.krebs12@gmail.com
-                            </li>
-                        </ul>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- footer -->
+    <!-- FOOTER -->
     <footer>
-        <a href="#inicio" class="arriba">
-            <i class="fa-solid fa-angles-up"></i>
-        </a>
-        <div class="redes">
-            <a href="https://www.linkedin.com/in/germankrebs/" target="_blank">
-                <i class="fa-brands fa-linkedin-in"></i>
+        <div class="footer-inner">
+            <span class="footer-logo">gk<span>.</span></span>
+            <span class="footer-copy">© 2026 Germán Krebs · Todos los derechos reservados</span>
+            <a href="#inicio" class="footer-top" aria-label="Volver arriba">
+                <i class="fa-solid fa-angles-up"></i>
             </a>
         </div>
     </footer>
 
+    <!-- Modal certificado -->
+    <div id="cert-modal" class="cert-modal" onclick="cerrarCert(event)">
+        <div class="cert-modal-box">
+            <button class="cert-close" onclick="cerrarCertBtn()"><i class="fa-solid fa-xmark"></i></button>
+            <iframe id="cert-frame" src="" title="Certificado"></iframe>
+        </div>
+    </div>
+
+    <!-- Scripts -->
     <script src="script.js"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script type="text/javascript">emailjs.init('aFWHYgM2jvVbbCwTr');</script>
     <script src="mensaje.js"></script>
-
-    <script type="text/javascript"src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
-
-    <script type="text/javascript">emailjs.init('aFWHYgM2jvVbbCwTr')
-</script>
 </body>
-
 </html>

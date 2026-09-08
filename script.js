@@ -1,44 +1,63 @@
-let menuVisible = false;
+// ── Menú responsive ──────────────────────────────────────────
+const navToggle = document.getElementById('navToggle');
+const nav       = document.getElementById('nav');
 
-
-// Obtener el botón de navegación y el menú
-const navToggle = document.querySelector('.nav-responsive');
-const navMenu = document.querySelector('nav');
-
-// Agregar el evento de clic al botón
 navToggle.addEventListener('click', () => {
-    // Cambiar la clase 'responsive' para mostrar/ocultar el menú
-    navMenu.classList.toggle('responsive');
+    nav.classList.toggle('abierto');
 });
 
-function seleccionar(){
-    //oculto el menu una vez que selecciono una opcion
-    document.getElementById("nav").classList = "";
-    menuVisible = false;
+function cerrarMenu() {
+    nav.classList.remove('abierto');
 }
-//Funcion que aplica las animaciones de las habilidades
-function efectoHabilidades(){
-    var skills = document.getElementById("skills");
-    var distancia_skills = window.innerHeight - skills.getBoundingClientRect().top;
-    if(distancia_skills >= 300){
-        let habilidades = document.getElementsByClassName("progreso");
-        habilidades[0].classList.add("javascript");
-        habilidades[1].classList.add("htmlcss");
-        habilidades[2].classList.add("angular");
-        habilidades[3].classList.add("php");
-        habilidades[4].classList.add("mysql");
-        habilidades[5].classList.add("comunicacion");
-        habilidades[6].classList.add("trabajo");
-        habilidades[7].classList.add("creatividad");
-        habilidades[8].classList.add("dedicacion");
+
+// Cerrar menú al hacer clic fuera de él
+document.addEventListener('click', (e) => {
+    if (!nav.contains(e.target) && !navToggle.contains(e.target)) {
+        nav.classList.remove('abierto');
+    }
+});
+
+// ── Fade + slide-up al hacer scroll (tag-icon) ───────────────
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            const icons = entry.target.querySelectorAll('.tag-icon');
+            icons.forEach((icon, i) => {
+                setTimeout(() => {
+                    icon.classList.add('visible');
+                }, i * 80); // 80ms entre cada icono
+            });
+            observer.unobserve(entry.target); // solo se ejecuta una vez
+        }
+    });
+}, { threshold: 0.15 });
+
+// Observar cada contenedor .tags-icon
+document.querySelectorAll('.tags-icon').forEach(container => {
+    observer.observe(container);
+});
+
+// ── Modal certificado ─────────────────────────────────────────
+function abrirCert(src) {
+    document.getElementById('cert-frame').src = src;
+    document.getElementById('cert-modal').classList.add('abierto');
+    document.body.style.overflow = 'hidden';
+}
+
+function cerrarCertBtn() {
+    document.getElementById('cert-modal').classList.remove('abierto');
+    document.getElementById('cert-frame').src = '';
+    document.body.style.overflow = '';
+}
+
+// Cerrar al hacer clic en el fondo oscuro
+function cerrarCert(e) {
+    if (e.target === document.getElementById('cert-modal')) {
+        cerrarCertBtn();
     }
 }
 
-
-//detecto el scrolling para aplicar la animacion de la barra de habilidades
-window.onscroll = function(){
-    efectoHabilidades();
-} 
-
-
-
+// Cerrar con Escape
+document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') cerrarCertBtn();
+});
