@@ -677,6 +677,71 @@ footer {
 }
 
 /* ═══════════════════════════════════════════════════════════════
+   OTRAS EXPERIENCIAS
+═══════════════════════════════════════════════════════════════ */
+.otras-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+.otra-card {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 24px 28px;
+    opacity: .75;
+    transition: opacity .2s, border-color .2s;
+}
+.otra-card:hover {
+    opacity: 1;
+    border-color: var(--border);
+}
+.otra-icon {
+    width: 44px;
+    height: 44px;
+    background: var(--bg-input);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+.otra-icon i {
+    font-size: 18px;
+    color: var(--text-muted);
+}
+.otra-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+.otra-info h4 {
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--text);
+}
+.otra-empresa {
+    font-size: 13px;
+    color: var(--text-muted);
+    font-weight: 500;
+}
+.otra-fecha {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    color: var(--text-muted);
+    margin-bottom: 6px;
+}
+.otra-info p {
+    font-size: 13px;
+    color: var(--text-muted);
+    line-height: 1.65;
+}
+
+/* ═══════════════════════════════════════════════════════════════
    CONTACTO
 ═══════════════════════════════════════════════════════════════ */
 .contacto-sub {
